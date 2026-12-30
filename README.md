@@ -39,10 +39,27 @@ $5 after a 7-day free trial.
 
 ## Alexa alerts (requires the Alexa Devices plugin)
 
-1. In the eisy plugin store, install Alexa Devices (version 2.1 or newer): https://github.com/macjeff/alexa-devices-eisy
+1. In the eisy plugin store, install Alexa Devices (version 2.2 or newer): https://github.com/macjeff/alexa-devices-eisy
 2. Sign it in by following its help, until your Echo devices show as nodes.
-3. On the Sky Watch Configuration page add the setting alexa_alerts with the value yes and press Save Changes. To use one Echo or speaker group only, set alexa_device.
+3. On the Sky Watch Configuration page add the setting alexa_alerts with the value yes and press Save Changes. To use just one Echo, set alexa_device to its name (for example Kitchen) or its number; leave it empty and every Echo speaks. Names need Alexa Devices 2.2 or newer. See "Pick which Echo speaks" below.
 4. Press Send Test Alert on the Sky Watch controller node.
+
+### Pick which Echo speaks
+
+By default every Echo speaks. To use just one:
+
+1. In eisy-ui, open the **Alexa Devices** plugin and click its **Announcements** node.
+2. Press **Set Target**. The list shows every Echo and speaker group with its number, like **Kitchen (5)** or **Jeffs office (11)**. Do not choose one; just read it and close the list.
+3. Open this plugin's **Configuration** page, add the setting **alexa_device**, and type the name (`Kitchen`) or the number (`5`). Press **Save**.
+4. Press **Send Test Alert** on this plugin's controller node and listen. The Echo you picked should speak.
+
+Good to know:
+- A name or a number both work. Names are easier to read; numbers are shorter.
+- If two Echos have similar names, type the whole name. A name that fits two Echos is refused, and the log says so.
+- If the name matches no Echo, nothing is spoken and the log says "no Echo called ...". Check the spelling against the Set Target list.
+- Speaker groups work too, so one group can reach many Echos.
+- If you ever delete and reinstall Alexa Devices, names keep working, but numbers might change. Check the Set Target list again.
+- To pick the Echo for one message only, start `alexa_message` with `[device Kitchen]` or `[device 5]`. Start it with `[announce]` for the announcement chime. You can use both: `[device Kitchen] [announce] Heads up. {what}`.
 
 ## Alert settings
 
@@ -53,6 +70,8 @@ pass_alert_minutes (10) and launch_alert_minutes (60) set how early you are warn
 CelesTrak (satellite orbits), Launch Library 2 by The Space Devs (launches), NOAA Space Weather Prediction Center (space weather), National Weather Service (clouds), US Census Bureau and zippopotam.us (location).
 
 ## Change log
+
+- 1.0.1 - December 30, 2026: the Echo for Alexa alerts can be chosen by its name (for example Kitchen) or its number. The Alexa instructions are rewritten step by step. Names need Alexa Devices 2.2 or newer.
 
 1.0.0: First release.
 
