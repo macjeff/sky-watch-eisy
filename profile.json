@@ -1,0 +1,1637 @@
+{
+  "editors": [
+    {
+      "id": "ns_clock",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-1440"
+        }
+      ]
+    },
+    {
+      "id": "ns_date",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-366"
+        }
+      ]
+    },
+    {
+      "id": "ns_day",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-10",
+          "names": {
+            "0": "None",
+            "1": "Today",
+            "2": "Tomorrow",
+            "3": "Sunday",
+            "4": "Monday",
+            "5": "Tuesday",
+            "6": "Wednesday",
+            "7": "Thursday",
+            "8": "Friday",
+            "9": "Saturday",
+            "10": "Over A Week Away"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_dir",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-16",
+          "names": {
+            "0": "N",
+            "1": "NNE",
+            "2": "NE",
+            "3": "ENE",
+            "4": "E",
+            "5": "ESE",
+            "6": "SE",
+            "7": "SSE",
+            "8": "S",
+            "9": "SSW",
+            "10": "SW",
+            "11": "WSW",
+            "12": "W",
+            "13": "WNW",
+            "14": "NW",
+            "15": "NNW",
+            "16": "None"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_deg",
+      "ranges": [
+        {
+          "uom": "14",
+          "min": 0,
+          "max": 360,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ns_alt",
+      "ranges": [
+        {
+          "uom": "14",
+          "min": -90,
+          "max": 180,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ns_pct",
+      "ranges": [
+        {
+          "uom": "51",
+          "min": 0,
+          "max": 100,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ns_chance",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-5",
+          "names": {
+            "0": "Unknown",
+            "1": "Good",
+            "2": "Fair",
+            "3": "Poor",
+            "4": "Not Visible",
+            "5": "Daylight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_days",
+      "ranges": [
+        {
+          "uom": "10",
+          "min": 0,
+          "max": 9999,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ns_min",
+      "ranges": [
+        {
+          "uom": "45",
+          "min": 0,
+          "max": 1440,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ns_miles",
+      "ranges": [
+        {
+          "uom": "116",
+          "min": 0,
+          "max": 20000,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ns_num",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 1000000,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ns_yesno",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-2",
+          "names": {
+            "0": "No",
+            "1": "Yes",
+            "2": "Unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_updown",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-1",
+          "names": {
+            "0": "Below Horizon",
+            "1": "Up"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_phase",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-7",
+          "names": {
+            "0": "New Moon",
+            "1": "Waxing Crescent",
+            "2": "First Quarter",
+            "3": "Waxing Gibbous",
+            "4": "Full Moon",
+            "5": "Waning Gibbous",
+            "6": "Last Quarter",
+            "7": "Waning Crescent"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_planet",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-2",
+          "names": {
+            "0": "Not Visible Tonight",
+            "1": "Up Later Tonight",
+            "2": "Up Now"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_star",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-15",
+          "names": {
+            "0": "None",
+            "1": "Sirius",
+            "2": "Arcturus",
+            "3": "Vega",
+            "4": "Capella",
+            "5": "Rigel",
+            "6": "Procyon",
+            "7": "Betelgeuse",
+            "8": "Altair",
+            "9": "Aldebaran",
+            "10": "Antares",
+            "11": "Spica",
+            "12": "Pollux",
+            "13": "Fomalhaut",
+            "14": "Deneb",
+            "15": "Regulus"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_const",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-11",
+          "names": {
+            "0": "None",
+            "1": "Orion",
+            "2": "Big Dipper",
+            "3": "Cassiopeia",
+            "4": "Northern Cross",
+            "5": "Scorpius",
+            "6": "Leo",
+            "7": "Taurus",
+            "8": "Gemini",
+            "9": "Sagittarius",
+            "10": "Great Square",
+            "11": "Little Dipper"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_thing",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-14",
+          "names": {
+            "0": "Nothing Special",
+            "1": "The Moon",
+            "2": "Mercury",
+            "3": "Venus",
+            "4": "Mars",
+            "5": "Jupiter",
+            "6": "Saturn",
+            "7": "Space Station Pass",
+            "8": "Tiangong Pass",
+            "9": "Meteor Shower",
+            "10": "Rocket Launch",
+            "11": "Eclipse",
+            "12": "Moon Or Planet Pairing",
+            "13": "Bright Stars",
+            "14": "Northern Lights"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_pass",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-4",
+          "names": {
+            "0": "No Pass Soon",
+            "1": "Pass Coming",
+            "2": "Pass Today",
+            "3": "Starting Soon",
+            "4": "Passing Now"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_shower",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-9",
+          "names": {
+            "0": "None",
+            "1": "Quadrantids",
+            "2": "Lyrids",
+            "3": "Eta Aquariids",
+            "4": "Delta Aquariids",
+            "5": "Perseids",
+            "6": "Orionids",
+            "7": "Leonids",
+            "8": "Geminids",
+            "9": "Ursids"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_moonlight",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-2",
+          "names": {
+            "0": "Dark Sky",
+            "1": "Some Moonlight",
+            "2": "Bright Moon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_status",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-5",
+          "names": {
+            "0": "None Listed",
+            "1": "Go",
+            "2": "To Be Confirmed",
+            "3": "Date Not Set",
+            "4": "On Hold",
+            "5": "Delayed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_word",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-0",
+          "names": {
+            "0": "None"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_orbit",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-8",
+          "names": {
+            "0": "Unknown",
+            "1": "Space Station",
+            "2": "Low Earth Orbit",
+            "3": "Polar Orbit",
+            "4": "High Orbit",
+            "5": "The Moon",
+            "6": "Deep Space",
+            "7": "Up And Back Down",
+            "8": "Other Orbit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_vis",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-4",
+          "names": {
+            "0": "Unknown",
+            "1": "Likely Visible",
+            "2": "Possibly Visible",
+            "3": "Not Visible From Here",
+            "4": "Hard To See In Daylight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_eclipse",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-6",
+          "names": {
+            "0": "None",
+            "1": "Total Lunar Eclipse",
+            "2": "Partial Lunar Eclipse",
+            "3": "Faint Lunar Eclipse",
+            "4": "Total Solar Eclipse",
+            "5": "Ring Solar Eclipse",
+            "6": "Partial Solar Eclipse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_sun",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-2",
+          "names": {
+            "0": "Daylight",
+            "1": "Twilight",
+            "2": "Dark"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ED_CONTROLLER_ST",
+      "ranges": [
+        {
+          "subset": "0,1",
+          "uom": "25",
+          "names": {
+            "0": "Not Connected",
+            "1": "Connected"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_out",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-2",
+          "names": {
+            "0": "Not Likely",
+            "1": "Possible Low In North",
+            "2": "Likely"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_storm",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-5",
+          "names": {
+            "0": "No Storm",
+            "1": "Minor Storm G1",
+            "2": "Moderate Storm G2",
+            "3": "Strong Storm G3",
+            "4": "Severe Storm G4",
+            "5": "Extreme Storm G5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_pct",
+      "ranges": [
+        {
+          "uom": "51",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "au_kp",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 9,
+          "step": 0.01,
+          "prec": 2
+        }
+      ]
+    },
+    {
+      "id": "au_worth",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-3",
+          "names": {
+            "0": "No Aurora Expected",
+            "1": "No Too Cloudy",
+            "2": "Maybe",
+            "3": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_best",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-3",
+          "names": {
+            "0": "None",
+            "1": "Tonight",
+            "2": "Tomorrow Night",
+            "3": "In 2 Nights"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_hrs",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 24,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "au_speed",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 3000,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "au_bz",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": -100,
+          "max": 100,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "au_min",
+      "ranges": [
+        {
+          "uom": "45",
+          "min": 0,
+          "max": 300,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "au_flarenum",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 99.9,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "au_surge",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-3",
+          "names": {
+            "0": "Quiet",
+            "1": "Building",
+            "2": "Surge Likely",
+            "3": "No Data"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_rscale",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-5",
+          "names": {
+            "0": "No Radio Blackout",
+            "1": "Minor R1",
+            "2": "Moderate R2",
+            "3": "Strong R3",
+            "4": "Severe R4",
+            "5": "Extreme R5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_sscale",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-5",
+          "names": {
+            "0": "No Radiation Storm",
+            "1": "Minor S1",
+            "2": "Moderate S2",
+            "3": "Strong S3",
+            "4": "Severe S4",
+            "5": "Extreme S5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "au_flare",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-4",
+          "names": {
+            "0": "A Quiet",
+            "1": "B Small",
+            "2": "C Medium",
+            "3": "M Strong",
+            "4": "X Major"
+          }
+        }
+      ]
+    }
+  ],
+  "nodedefs": [
+    {
+      "id": "controller",
+      "name": "Sky Watch",
+      "icon": "GenericCtl",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Status",
+          "editor": "ED_CONTROLLER_ST"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "REFRESH",
+            "name": "Update Now",
+            "native": "false"
+          },
+          {
+            "id": "TESTALERT",
+            "name": "Send Test Alert",
+            "native": "false"
+          },
+          {
+            "id": "RESTART",
+            "name": "Restart Plugin",
+            "native": "false"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "tonight",
+      "name": "Tonight",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Best To See",
+          "editor": "ns_thing"
+        },
+        {
+          "id": "GV1",
+          "name": "Chance Of Seeing",
+          "editor": "ns_chance"
+        },
+        {
+          "id": "GV2",
+          "name": "Cloud Cover",
+          "editor": "ns_pct"
+        },
+        {
+          "id": "GV3",
+          "name": "Next Event",
+          "editor": "ns_thing"
+        },
+        {
+          "id": "GV4",
+          "name": "Next Event Day",
+          "editor": "ns_day"
+        },
+        {
+          "id": "GV5",
+          "name": "Next Event Time",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV6",
+          "name": "Next Event Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV7",
+          "name": "Next Event Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV8",
+          "name": "Sunset",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV9",
+          "name": "Dark Sky Starts",
+          "editor": "ns_clock"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "icon": "Light",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Phase",
+          "editor": "ns_phase"
+        },
+        {
+          "id": "GV1",
+          "name": "Percent Lit",
+          "editor": "ns_pct"
+        },
+        {
+          "id": "GV2",
+          "name": "In The Sky",
+          "editor": "ns_updown"
+        },
+        {
+          "id": "GV3",
+          "name": "Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV4",
+          "name": "Compass Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV5",
+          "name": "Height Above Horizon",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV6",
+          "name": "Next Rise",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV7",
+          "name": "Next Set",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV8",
+          "name": "Next Full Moon",
+          "editor": "ns_date"
+        },
+        {
+          "id": "GV9",
+          "name": "Days To Full Moon",
+          "editor": "ns_days"
+        },
+        {
+          "id": "GV10",
+          "name": "Next New Moon",
+          "editor": "ns_date"
+        },
+        {
+          "id": "GV11",
+          "name": "Days To New Moon",
+          "editor": "ns_days"
+        },
+        {
+          "id": "GV12",
+          "name": "Next Full Is A Supermoon",
+          "editor": "ns_yesno"
+        },
+        {
+          "id": "GV13",
+          "name": "Distance In Miles",
+          "editor": "ns_num"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "planet",
+      "name": "Planet",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Visibility",
+          "editor": "ns_planet"
+        },
+        {
+          "id": "GV1",
+          "name": "Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV2",
+          "name": "Compass Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV3",
+          "name": "Height Above Horizon",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV4",
+          "name": "Best Time",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV5",
+          "name": "Rises",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV6",
+          "name": "Sets",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV7",
+          "name": "Chance Of Seeing",
+          "editor": "ns_chance"
+        },
+        {
+          "id": "GV8",
+          "name": "Cloud Cover",
+          "editor": "ns_pct"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "stars",
+      "name": "Bright Stars",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Star 1",
+          "editor": "ns_star"
+        },
+        {
+          "id": "GV1",
+          "name": "Star 1 Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV2",
+          "name": "Star 1 Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV3",
+          "name": "Star 1 Height",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV4",
+          "name": "Star 2",
+          "editor": "ns_star"
+        },
+        {
+          "id": "GV5",
+          "name": "Star 2 Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV6",
+          "name": "Star 2 Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV7",
+          "name": "Star 2 Height",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV8",
+          "name": "Star 3",
+          "editor": "ns_star"
+        },
+        {
+          "id": "GV9",
+          "name": "Star 3 Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV10",
+          "name": "Star 3 Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV11",
+          "name": "Star 3 Height",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV12",
+          "name": "Look At",
+          "editor": "ns_clock"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "consts",
+      "name": "Constellations",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Pattern 1",
+          "editor": "ns_const"
+        },
+        {
+          "id": "GV1",
+          "name": "Pattern 1 Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV2",
+          "name": "Pattern 1 Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV3",
+          "name": "Pattern 1 Height",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV4",
+          "name": "Pattern 2",
+          "editor": "ns_const"
+        },
+        {
+          "id": "GV5",
+          "name": "Pattern 2 Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV6",
+          "name": "Pattern 2 Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV7",
+          "name": "Pattern 2 Height",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV8",
+          "name": "Pattern 3",
+          "editor": "ns_const"
+        },
+        {
+          "id": "GV9",
+          "name": "Pattern 3 Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV10",
+          "name": "Pattern 3 Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV11",
+          "name": "Pattern 3 Height",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV12",
+          "name": "Look At",
+          "editor": "ns_clock"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "sat",
+      "name": "Satellite Passes",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Pass",
+          "editor": "ns_pass"
+        },
+        {
+          "id": "GV1",
+          "name": "Day",
+          "editor": "ns_day"
+        },
+        {
+          "id": "GV2",
+          "name": "Appears",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV3",
+          "name": "Appears Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV4",
+          "name": "Appears Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV5",
+          "name": "Highest",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV6",
+          "name": "Highest Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV7",
+          "name": "Highest Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV8",
+          "name": "Highest Height",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV9",
+          "name": "Disappears",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV10",
+          "name": "Disappears Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV11",
+          "name": "Disappears Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV12",
+          "name": "Minutes Visible",
+          "editor": "ns_min"
+        },
+        {
+          "id": "GV13",
+          "name": "Chance Of Seeing",
+          "editor": "ns_chance"
+        },
+        {
+          "id": "GV14",
+          "name": "Cloud Cover",
+          "editor": "ns_pct"
+        },
+        {
+          "id": "GV15",
+          "name": "Next Visible Day",
+          "editor": "ns_day"
+        },
+        {
+          "id": "GV16",
+          "name": "Next Visible Time",
+          "editor": "ns_clock"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "meteor",
+      "name": "Meteor Shower",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Next Shower",
+          "editor": "ns_shower"
+        },
+        {
+          "id": "GV1",
+          "name": "Peak Night",
+          "editor": "ns_date"
+        },
+        {
+          "id": "GV2",
+          "name": "Days Until Peak",
+          "editor": "ns_days"
+        },
+        {
+          "id": "GV3",
+          "name": "Best Time",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV4",
+          "name": "Look Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV5",
+          "name": "Compass Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV6",
+          "name": "Height Above Horizon",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV7",
+          "name": "Moonlight",
+          "editor": "ns_moonlight"
+        },
+        {
+          "id": "GV8",
+          "name": "Best Case Per Hour",
+          "editor": "ns_num"
+        },
+        {
+          "id": "GV9",
+          "name": "Chance Of Seeing",
+          "editor": "ns_chance"
+        },
+        {
+          "id": "GV10",
+          "name": "Cloud Cover",
+          "editor": "ns_pct"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "launch",
+      "name": "Rocket Launch",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Launch",
+          "editor": "ns_status"
+        },
+        {
+          "id": "GV1",
+          "name": "Mission",
+          "editor": "ns_word"
+        },
+        {
+          "id": "GV2",
+          "name": "Launch Pad",
+          "editor": "ns_word"
+        },
+        {
+          "id": "GV3",
+          "name": "Date",
+          "editor": "ns_date"
+        },
+        {
+          "id": "GV4",
+          "name": "Time",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV5",
+          "name": "Days Until",
+          "editor": "ns_days"
+        },
+        {
+          "id": "GV6",
+          "name": "Going To",
+          "editor": "ns_orbit"
+        },
+        {
+          "id": "GV7",
+          "name": "Flies Toward",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV8",
+          "name": "Look Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV9",
+          "name": "Look Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV10",
+          "name": "Pad Miles From You",
+          "editor": "ns_miles"
+        },
+        {
+          "id": "GV11",
+          "name": "Can You See It",
+          "editor": "ns_vis"
+        },
+        {
+          "id": "GV12",
+          "name": "Cloud Cover",
+          "editor": "ns_pct"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "events",
+      "name": "Sky Events",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Next Eclipse",
+          "editor": "ns_eclipse"
+        },
+        {
+          "id": "GV1",
+          "name": "Eclipse Date",
+          "editor": "ns_date"
+        },
+        {
+          "id": "GV2",
+          "name": "Days Until Eclipse",
+          "editor": "ns_days"
+        },
+        {
+          "id": "GV3",
+          "name": "Eclipse Peak Time",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV4",
+          "name": "Eclipse Visible Here",
+          "editor": "ns_yesno"
+        },
+        {
+          "id": "GV5",
+          "name": "Pairing First",
+          "editor": "ns_thing"
+        },
+        {
+          "id": "GV6",
+          "name": "Pairing Second",
+          "editor": "ns_thing"
+        },
+        {
+          "id": "GV7",
+          "name": "Pairing Date",
+          "editor": "ns_date"
+        },
+        {
+          "id": "GV8",
+          "name": "Pairing Time",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV9",
+          "name": "Pairing Direction",
+          "editor": "ns_dir"
+        },
+        {
+          "id": "GV10",
+          "name": "Pairing Heading",
+          "editor": "ns_deg"
+        },
+        {
+          "id": "GV11",
+          "name": "Pairing Height",
+          "editor": "ns_alt"
+        },
+        {
+          "id": "GV12",
+          "name": "Degrees Apart",
+          "editor": "ns_alt"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "sun",
+      "name": "Sun",
+      "icon": "Weather",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Sky",
+          "editor": "ns_sun"
+        },
+        {
+          "id": "GV1",
+          "name": "Sunset",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV2",
+          "name": "Bright Twilight Ends",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV3",
+          "name": "Dark Sky Starts",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV4",
+          "name": "Dark Sky Ends",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV5",
+          "name": "Sunrise",
+          "editor": "ns_clock"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "aurnow",
+      "name": "Aurora Now",
+      "icon": "Weather",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Aurora",
+          "editor": "au_out"
+        },
+        {
+          "id": "GV1",
+          "name": "Chance Overhead",
+          "editor": "au_pct"
+        },
+        {
+          "id": "GV2",
+          "name": "Kp Now",
+          "editor": "au_kp"
+        },
+        {
+          "id": "GV3",
+          "name": "Solar Storm",
+          "editor": "au_storm"
+        },
+        {
+          "id": "GV4",
+          "name": "Kp Needed Here",
+          "editor": "au_kp"
+        },
+        {
+          "id": "GV5",
+          "name": "Worth Going Out Tonight",
+          "editor": "au_worth"
+        },
+        {
+          "id": "GV6",
+          "name": "Best Night This Week",
+          "editor": "au_best"
+        },
+        {
+          "id": "GV7",
+          "name": "Hours of Darkness Tonight",
+          "editor": "au_hrs"
+        },
+        {
+          "id": "GV8",
+          "name": "Moon Lit Tonight",
+          "editor": "au_pct"
+        },
+        {
+          "id": "GV9",
+          "name": "Best Time Tonight",
+          "editor": "ns_clock"
+        },
+        {
+          "id": "GV10",
+          "name": "Solar Wind Speed km per s",
+          "editor": "au_speed"
+        },
+        {
+          "id": "GV11",
+          "name": "Bz nT",
+          "editor": "au_bz"
+        },
+        {
+          "id": "GV12",
+          "name": "Aurora Surge",
+          "editor": "au_surge"
+        },
+        {
+          "id": "GV13",
+          "name": "Surge Minutes Away",
+          "editor": "au_min"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "aurnight",
+      "name": "Aurora Night",
+      "icon": "Weather",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Aurora",
+          "editor": "au_out"
+        },
+        {
+          "id": "GV1",
+          "name": "Highest Kp",
+          "editor": "au_kp"
+        },
+        {
+          "id": "GV2",
+          "name": "Solar Storm",
+          "editor": "au_storm"
+        },
+        {
+          "id": "GV3",
+          "name": "Cloud Cover",
+          "editor": "au_pct"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "aurspace",
+      "name": "Space Weather",
+      "icon": "Weather",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Radio Blackout Now",
+          "editor": "au_rscale"
+        },
+        {
+          "id": "GV1",
+          "name": "Radiation Storm Now",
+          "editor": "au_sscale"
+        },
+        {
+          "id": "GV2",
+          "name": "Flare Class Now",
+          "editor": "au_flare"
+        },
+        {
+          "id": "GV3",
+          "name": "Flare Strength Now",
+          "editor": "au_flarenum"
+        },
+        {
+          "id": "GV4",
+          "name": "Biggest Flare 6 Hours",
+          "editor": "au_flare"
+        },
+        {
+          "id": "GV5",
+          "name": "Biggest Flare Strength",
+          "editor": "au_flarenum"
+        },
+        {
+          "id": "GV6",
+          "name": "Geomagnetic Storm Now",
+          "editor": "au_storm"
+        },
+        {
+          "id": "GV7",
+          "name": "Storm Forecast Tomorrow",
+          "editor": "au_storm"
+        },
+        {
+          "id": "GV8",
+          "name": "Storm Forecast In 2 Days",
+          "editor": "au_storm"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    }
+  ],
+  "linkdefs": []
+}
